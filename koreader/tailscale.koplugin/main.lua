@@ -308,7 +308,7 @@ function TailscaleButton:showPanel()
                 end),
             },
             {
-                text = _("Check KoboHub"),
+                text = _("Check KOHub"),
                 enabled = wifi_on,
                 callback = run(function()
                     UIManager:broadcastEvent(require("ui/event"):new("KoboHubCheckNow"))

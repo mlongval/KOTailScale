@@ -1,13 +1,13 @@
-# Kobo TailScale
+# KOTailScale
 
-> **Part of [KoboKit](https://github.com/mlongval/KoboKit)**, a small app system for Kobo e-readers built
+> **Part of [KOKit](https://github.com/mlongval/KOKit)**, a small app system for Kobo e-readers built
 > on KOReader. **Start there** for simple installation instructions.
 >
 > ⚠️ **Written by an AI, no warranty.** This code was written almost
 > entirely by Claude (Anthropic's AI). It comes with no guarantee of any
 > kind, including fitness for any purpose. It may crash, lose your data,
 > or stop your Kobo from working. That would not be my fault. Read the
-> [disclaimer](https://github.com/mlongval/KoboKit/blob/main/DISCLAIMER.md) and back up your Kobo first.
+> [disclaimer](https://github.com/mlongval/KOKit/blob/main/DISCLAIMER.md) and back up your Kobo first.
 
 ![platform](https://img.shields.io/badge/platform-Kobo%20eReader-2f3437?style=flat-square)
 ![device](https://img.shields.io/badge/tested%20on-Elipsa%20v1-6b4fbb?style=flat-square)
@@ -279,9 +279,9 @@ and NiLuJe's kernel-config answer on
 
 ## Issues
 
-Please open issues on [KoboKit](https://github.com/mlongval/KoboKit/issues) using its forms, and read
-[how issues work](https://github.com/mlongval/KoboKit/blob/main/CONTRIBUTING.md) first. Fixes are made by
+Please open issues on [KOKit](https://github.com/mlongval/KOKit/issues) using its forms, and read
+[how issues work](https://github.com/mlongval/KOKit/blob/main/CONTRIBUTING.md) first. Fixes are made by
 Claude Code, so only clearly described, reproducible problems and concrete
 change requests are accepted.
 
-This repository also works on its own, without the rest of KoboKit.
+This repository also works on its own, without the rest of KOKit.
