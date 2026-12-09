@@ -1,0 +1,5 @@
+# Start Tailscale at boot and keep it on: rcS re-triggers the devices just
+# after it has launched the Kobo software, and boot.sh then starts the
+# keep-alive loop once per boot. Installed by KoboTailScale/install-boot.sh.
+ACTION=="add", SUBSYSTEM=="net", KERNEL=="lo", RUN+="/usr/local/tailscale-boot/boot.sh"
+ACTION=="add", SUBSYSTEM=="block", KERNEL=="mmcblk0", RUN+="/usr/local/tailscale-boot/boot.sh"
